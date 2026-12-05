@@ -14,14 +14,15 @@ public class CalculadoraPedido {
     public double calcularValorFinal(double precoUnitario, int quantidade, double percentualDesconto){
         double percentualAplicado = percentualDesconto;
         if(quantidade >= 10){
-            percentualAplicado = quantidade + 5;
+            percentualAplicado = percentualAplicado + 5;
         }
         if(percentualAplicado > 50){
             percentualAplicado = 50;
         }
         double subtotal = calcularSubtotal(precoUnitario, quantidade);
-        double desconto = calcularDesconto(precoUnitario, percentualAplicado);
+        double desconto = calcularDesconto(subtotal, percentualAplicado);
         double valorTotal = subtotal - desconto;
         return Math.round(valorTotal * 100) / 100.0;
     }
+
 }
