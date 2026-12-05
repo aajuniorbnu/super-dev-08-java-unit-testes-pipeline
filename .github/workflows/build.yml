@@ -7,8 +7,8 @@ on:
 jobs:
   build-aplicacao:
     runs-on: ubuntu-latest
-    -name: Clonar o projeto
-    uses: actions/checkout@v7
+      - name: Clonar o projeto
+        uses: actions/checkout@v7
     #git add.
     #git commit -m "fix:ajustado o workflow adicionado trigger"
     #git push origin fix/workflows
