@@ -1,6 +1,16 @@
 name: Build Java
+#quando o workflow vai ser executado
+on:
+  push: #a cada push, em qualquer branch
+  workflow_dispatch: #e tambem pelo botao "run workflow"na aba actions
+
 jobs:
   build-aplicacao:
     runs-on: ubuntu-latest
-    -name: Clonar o projeto
-    uses: actions/checkout@v7
+    steps:
+
+      - name: Clonar o projeto
+        uses: actions/checkout@v7
+    #git add.
+    #git commit -m "fix:ajustado o workflow adicionado trigger"
+    #git push origin fix/workflows
