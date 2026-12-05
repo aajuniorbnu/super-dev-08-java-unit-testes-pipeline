@@ -1,0 +1,6 @@
+name: Build Java
+jobs:
+  build-aplicacao:
+    runs-on: ubuntu-latest
+    -name: Clonar o projeto
+    uses: actions/checkout@v7
