@@ -105,7 +105,7 @@ public class CalculadorPedidoTest {
 
     void deveAplicarTetoDepoisDeSomarBonusPorVolume(){
         CalculadoraPedido calculadora = new CalculadoraPedido();
-        double valorFinal = calculadora.calcularValorFinal(10.00, 10, 40);
+        double valorFinal = calculadora.calcularValorFinal(10.00, 10, 50);
         assertEquals(50.0, valorFinal, 0.001);
     }
 
