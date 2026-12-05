@@ -7,4 +7,21 @@ public class CalculadoraPedido {
         //Arredonda para 2 casas decimais(centavos)
         return Math.round(subtotal * 100) / 100.0;
     }
+    public double calcularDesconto(double valor, double percentual){
+        double desconto = valor * percentual / 100;
+        return Math.round(desconto * 100) / 100.0;
+    }
+    public double calcularValorFinal(double precoUnitario, int quantidade, double percentualDesconto){
+        double percentualAplicado = percentualDesconto;
+        if(quantidade >= 10){
+            percentualAplicado = quantidade + 5;
+        }
+        if(percentualAplicado > 50){
+            percentualAplicado = 50;
+        }
+        double subtotal = calcularSubtotal(precoUnitario, quantidade);
+        double desconto = calcularDesconto(precoUnitario, percentualAplicado);
+        double valorTotal = subtotal - desconto;
+        return Math.round(valorTotal * 100) / 100.0;
+    }
 }
