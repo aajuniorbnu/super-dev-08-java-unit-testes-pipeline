@@ -7,6 +7,8 @@ on:
 jobs:
   build-aplicacao:
     runs-on: ubuntu-latest
+    steps:
+
       - name: Clonar o projeto
         uses: actions/checkout@v7
     #git add.
